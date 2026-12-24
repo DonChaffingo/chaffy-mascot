@@ -1,2 +1,103 @@
-# chaffy-mascot
-Chaffy, a desktop mascot for Windows
+![Chaffy and friends](docs/banner.png)
+
+# Chaffy & friends
+
+A desktop mascot for Windows. Chaffy runs a little bar on your taskbar, together with **InfurNozz**, **Gromas**, **Lumi** and **Brasa**. They walk around, chat, make friends, fall out, climb your windows and react to what you do.
+
+**[Download the latest version](https://github.com/DonChaffingo/chaffy-mascot/releases/latest)** · Windows 10 or 11, 64-bit · nothing to install
+
+## Getting started
+
+1. Download **Chaffy.zip** from the [latest release](https://github.com/DonChaffingo/chaffy-mascot/releases/latest).
+2. Unzip the whole folder somewhere normal, like Documents (not Program Files).
+3. Double-click **Chaffy.exe**.
+
+Windows may show a blue "Windows protected your PC" warning, because the app doesn't have a paid certificate. If you downloaded it from this page, click **More info**, then **Run anyway**.
+
+## Controls
+
+| Do this | And this happens |
+|---|---|
+| **Right-click** anyone | Opens their menu |
+| **Left-click** them | Pets them |
+| **Click Lumi or Brasa** on Chaffy's shoulders | They react in their own way |
+| **Drag** | Picks them up |
+| **Let go while moving** | Throws them, ragdoll and all |
+| **Throw one at another** | Knocks both over |
+| **Drop Lumi or Brasa** on Chaffy's shoulder | Puts them back up there |
+| **Esc**, or click outside | Closes the menu |
+
+## The menu
+
+![The menus](docs/menu.png)
+
+Everyone has their own menu, in their own colors. Chaffy's has the main settings:
+
+| Tab | What's inside |
+|---|---|
+| **Me** | Mood, moves (wave, dance, sit, sleep, popcorn...), outfit and size |
+| **Crew** | How many are on screen, who they are, and what they do together |
+| **Play** | Spotify, Discord and music |
+| **Alerts** | Your reminders, water, breaks and PC warnings |
+| **Setup** | Activity level, speech bubbles, updates, ragdolls, start with Windows and Quit |
+
+## Meet the crew
+
+| Who | What they're like | Special move |
+|---|---|---|
+| **Chaffy** | Runs the bar and serves the drinks. Two outfits: Barman and Girlfailure | Takes a bow |
+| **InfurNozz** | Scholar with a grimoire. Plague doctors, magic and Destiny 2 | Consults the grimoire, which sometimes bites back |
+| **Gromas** | Anime fan whose voice cracks a LOT | Powers up |
+| **Lumi** | Small, sweet and a bit scared of everything | Panics a little |
+| **Brasa** | Small, loud and up to no good | Laughs like a villain |
+
+## What they do
+
+![A few moments](docs/moments.png)
+
+- **They have a life.** They get tired, hungry, lonely and bored. They chat, nap, share drinks, prank each other and make up, and their friendships change over time.
+- **They come and go in style.** Falling from the sky, a puff of smoke, flames, a rocket launch... Choose how many you want in **Crew**.
+- **They climb your windows** and ride along when you move them.
+- **They dance** when music plays, and fall asleep if you're away for five minutes.
+- **They stay out of your games.** With a full-screen game, they move to another monitor or hide.
+
+### Spotify
+
+They see what's playing in the Spotify desktop app and have opinions about it. Each one has favorite artists, and some they can't stand. You can pause and skip from **Play**. If you're feeling brave, let Brasa skip songs too.
+
+### Discord
+
+With the Discord desktop app open, they:
+
+- tell you about pings and calls, and act out the voices
+- sit down with popcorn when you watch a stream in a call. If they don't notice, use **Crew > Watch something together**
+- take a **group photo** that you can paste in a chat with Ctrl+V
+
+### Reminders and warnings
+
+Write your own reminders, once or repeating, and turn on the ones for water and breaks. They also warn you when the processor is at its limit or a disk is almost full.
+
+## Make it yours
+
+- **Too much going on?** Try **Setup > Calm**, **Stay in place**, or fewer friends in **Crew**.
+- **Change what they say.** Use **Edit the phrases** in Setup and **Edit what they say** in Crew. They are plain text files next to the app, and changes apply when you save.
+- **Memory.** All five at Small use about 400 MB. Bigger sizes use more, and fewer friends use less.
+
+## Updates
+
+Chaffy tells you when there's a new version, and you update from the menu. Your settings and phrases stay. Each update is checked against a digital signature before it's installed.
+
+## Privacy
+
+- No account, no password and no ads.
+- The app itself only connects to GitHub, to look for new versions. It sends nothing about you, and you can turn it off in **Setup**.
+- **Discord:** it only sees the number in the window title, whether the microphone is in use, how loud the call is and whether video is playing. It doesn't read messages, record anything or see what's in a stream.
+- **Spotify:** it uses Windows' own media controls to see the song and to pause or skip.
+
+## Uninstall
+
+Turn off **Start with Windows** if you turned it on, choose **Quit**, and delete the folder.
+
+## Credits
+
+Made by Chaffy, with help from Claude. The characters are the VRChat avatars of Chaffy, InfurNozz and Gromas. Please don't reuse the characters or their images without asking their owners.

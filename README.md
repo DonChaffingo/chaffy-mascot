@@ -39,7 +39,7 @@ Everyone has their own menu, in their own colors. Chaffy's has the main settings
 | **Crew** | How many are on screen, who they are, and what they do together |
 | **Play** | Spotify, Discord and music |
 | **Alerts** | Your reminders, water, breaks and PC warnings |
-| **Setup** | Activity level, speech bubbles, updates, ragdolls, start with Windows and Quit |
+| **Setup** | Activity level, speech bubbles, automatic update checks, ragdolls, start with Windows and Quit |
 
 ## Meet the crew
 
@@ -85,7 +85,7 @@ Write your own reminders, once or repeating, and turn on the ones for water and 
 
 ## Updates
 
-Chaffy tells you when there's a new version, and you update from the menu. Your settings and phrases stay. Each update is checked against a digital signature before it's installed.
+Right-click Chaffy and choose **Check for updates**, at the bottom of the menu. If there's a new version, it asks whether you want to download it and only does it when you say yes. Chaffy also checks now and then and tells you when there's one. Your settings and phrases stay. Each update is checked against a digital signature before it's installed.
 
 ## Privacy
 

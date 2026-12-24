@@ -36,10 +36,12 @@ Everyone has their own menu, in their own colors. Chaffy's has the main settings
 | Tab | What's inside |
 |---|---|
 | **Me** | Mood, moves (wave, dance, sit, sleep, popcorn...), outfit and size |
-| **Crew** | How many are on screen, who they are, and what they do together |
+| **Crew** | **Spawn** and **Despawn** each one, and start a fight, food fight, football match and more |
 | **Play** | Spotify, Discord and music |
 | **Alerts** | Your reminders, water, breaks and PC warnings |
-| **Setup** | Activity level, speech bubbles, automatic update checks, ragdolls, start with Windows and Quit |
+| **Setup** | Activity level, speech bubbles, sounds, nuisance mode, fights, automatic update checks, ragdolls, start with Windows and Quit |
+
+**Close app**, at the bottom of Chaffy's menu, closes everything.
 
 ## Meet the crew
 
@@ -60,6 +62,26 @@ Everyone has their own menu, in their own colors. Chaffy's has the main settings
 - **They climb your windows** and ride along when you move them.
 - **They dance** when music plays, and fall asleep if you're away for five minutes.
 - **They stay out of your games.** With a full-screen game, they move to another monitor or hide.
+
+### Sounds
+
+Everyone has their own voice and noises: punches, laughs, landings, even footsteps. Choose **Off**, **Quiet**, **Normal** or **Loud** in **Setup > Sounds**, where you can also turn off the babble when they talk or keep them quiet during Discord calls.
+
+### Silly stuff
+
+It happens now and then on its own, or start it from **Crew**:
+
+- **Fights**, with a proper cartoon dust cloud
+- **Food fight**, each with their own ammo
+- **Football**, first to three. Click the ball to kick it yourself
+- **Karaoke**, including Gromas's voice cracks
+- **Maco tower**, until Brasa kicks it
+- **Hat stealing**
+- **Taskbar on fire**, and Lumi with a bucket. It's only a drawing, nothing is harmed
+
+### Nuisance mode
+
+Off by default, in **Setup**. They honk, leave notes and paw prints, pick fights and run off with your mouse pointer. To get the pointer back, pull hard or click. They never grab it while you hold a mouse button or play in full screen.
 
 ### Spotify
 

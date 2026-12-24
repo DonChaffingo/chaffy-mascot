@@ -23,7 +23,8 @@ Windows may show a blue "Windows protected your PC" warning, because the app doe
 | **Click Lumi or Brasa** on Chaffy's shoulders | They react in their own way |
 | **Drag** | Picks them up |
 | **Let go while moving** | Throws them, ragdoll and all |
-| **Throw one at another** | Knocks both over |
+| **Throw one at another** | Knocks both over. Throw *hard* and you get an anime impact, or a very dramatic dodge |
+| **Click the smash ball** when it floats by | Starts a Maco Smash match |
 | **Drop Lumi or Brasa** on Chaffy's shoulder | Puts them back up there |
 | **Esc**, or click outside | Closes the menu |
 
@@ -37,9 +38,9 @@ Everyone has their own menu, in their own colors. Chaffy's has the main settings
 |---|---|
 | **Me** | Mood, moves (wave, dance, sit, sleep, popcorn...), outfit and size |
 | **Crew** | **Spawn** and **Despawn** each one, and start a fight, food fight, football match and more |
-| **Play** | Spotify, Discord and music |
+| **Play** | Maco Smash, Spotify, Discord and music |
 | **Alerts** | Your reminders, water, breaks and PC warnings |
-| **Setup** | Activity level, speech bubbles, sounds, nuisance mode, fights, automatic update checks, ragdolls, start with Windows and Quit |
+| **Setup** | Activity level, speech bubbles, sounds, nuisance mode, anime fights, fight music, your files, automatic update checks, ragdolls, start with Windows and Quit |
 
 **Close app**, at the bottom of Chaffy's menu, closes everything.
 
@@ -67,11 +68,35 @@ Everyone has their own menu, in their own colors. Chaffy's has the main settings
 
 Everyone has their own voice and noises: punches, laughs, landings, even footsteps. Choose **Off**, **Quiet**, **Normal** or **Loud** in **Setup > Sounds**, where you can also turn off the babble when they talk or keep them quiet during Discord calls.
 
+### Anime fights
+
+Start one from **Crew**, or wait until two of them lose their temper. Expect impact frames, slow motion, dramatic dodges, X-ray skull crushers and an ultimate move for each of them. They also rummage through a sack for weapons: a squeaky hammer, a frying pan, a baguette, a fish and more. Click to skip a scene.
+
+In **Setup > Anime fights** you can turn off the full-screen scenes, the X-rays or the **flashing impact frames**. Turn the flashes off if you're sensitive to flashing lights.
+
+### Maco Smash
+
+Every so often a glowing ball flies across the screen. Click it to start a five-player free-for-all, or use **Play > Maco Smash**. Everyone has three lives. Knock the others off the stage, grab the weapons that drop in, and break the smash ball to unleash your ultimate.
+
+| Keys | What they do |
+|---|---|
+| **Arrows** or **WASD** | Move and jump |
+| **J** or **Z** | Attack. Hold a direction to change the move |
+| **K** or **X** | Special. With **down**, rummage for a weapon. With **up**, get back to the stage |
+| **L** or **C** | Guard and dodge |
+| **Esc** | Leave |
+
+You can also pick **Just watch**.
+
+### Your own fight music
+
+The app has its own fight theme. To use yours, choose **Setup > Fight music > Add a song...**, or drop your files in the music folder. The same menu has the choice of what plays.
+
 ### Silly stuff
 
 It happens now and then on its own, or start it from **Crew**:
 
-- **Fights**, with a proper cartoon dust cloud
+- **Fights**, from a cartoon dust cloud to a full anime duel
 - **Food fight**, each with their own ammo
 - **Football**, first to three. Click the ball to kick it yourself
 - **Karaoke**, including Gromas's voice cracks
@@ -102,7 +127,8 @@ Write your own reminders, once or repeating, and turn on the ones for water and 
 ## Make it yours
 
 - **Too much going on?** Try **Setup > Calm**, **Stay in place**, or fewer friends in **Crew**.
-- **Change what they say.** Use **Edit the phrases** in Setup and **Edit what they say** in Crew. They are plain text files next to the app, and changes apply when you save.
+- **Change what they say.** Use **Edit the phrases** in Setup and **Edit what they say** in Crew. They are plain text files, and changes apply when you save.
+- **Your files.** Settings, phrases, photos and music all live in one folder, **Chaffy files**, next to the app. Open it from **Setup > Open my files**. If you come from an older version, your loose files move in there by themselves.
 - **Memory.** All five at Small use about 400 MB. Bigger sizes use more, and fewer friends use less.
 
 ## Updates

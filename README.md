@@ -2,7 +2,7 @@
 
 # Chaffy & friends
 
-A desktop mascot for Windows. Chaffy runs a little bar on your taskbar, together with **InfurNozz**, **Gromas**, **Lumi** and **Brasa**. They walk around, chat, make friends, fall out, climb your windows and react to what you do.
+A desktop mascot for Windows. Chaffy runs a little bar on your taskbar, together with **InfurNozz**, **Gromas**, **Deivis Jenkins**, **Lumi** and **Brasa**. They walk around, chat, make friends, fall out, climb your windows and react to what you do.
 
 **[Download the latest version](https://github.com/DonChaffingo/chaffy-mascot/releases/latest)** · Windows 10 or 11, 64-bit · nothing to install
 
@@ -51,6 +51,7 @@ Everyone has their own menu, in their own colors. Chaffy's has the main settings
 | **Chaffy** | Runs the bar and serves the drinks. Two outfits: Barman and Girlfailure | Takes a bow |
 | **InfurNozz** | Scholar with a grimoire. Plague doctors, magic and Destiny 2 | Consults the grimoire, which sometimes bites back |
 | **Gromas** | Anime fan whose voice cracks a LOT | Powers up |
+| **Deivis Jenkins** | Something very old and very polite from the void. Loves hats | Looms over everyone |
 | **Lumi** | Small, sweet and a bit scared of everything | Panics a little |
 | **Brasa** | Small, loud and up to no good | Laughs like a villain |
 
@@ -76,7 +77,7 @@ In **Setup > Anime fights** you can turn off the full-screen scenes, the X-rays 
 
 ### Maco Smash
 
-Every so often a glowing ball flies across the screen. Click it to start a five-player free-for-all, or use **Play > Maco Smash**. Everyone has three lives. Knock the others off the stage, grab the weapons that drop in, and break the smash ball to unleash your ultimate.
+Every so often a glowing ball flies across the screen. Click it to start a six-player free-for-all, or use **Play > Maco Smash**. Everyone has three lives. Knock the others off the stage, grab the weapons that drop in, and break the smash ball to unleash your ultimate.
 
 | Keys | What they do |
 |---|---|
@@ -87,6 +88,8 @@ Every so often a glowing ball flies across the screen. Click it to start a five-
 | **Esc** | Leave |
 
 You can also pick **Just watch**.
+
+Once in a while, a ball turns up black and with eyes, or a hat falls that belongs to nobody. Those lead to a much darker place, where something very big is watching, and it joins the fight. Can't wait? Use **Play > Maco Smash > Release a corrupted ball...**
 
 ### Your own fight music
 
@@ -129,7 +132,7 @@ Write your own reminders, once or repeating, and turn on the ones for water and 
 - **Too much going on?** Try **Setup > Calm**, **Stay in place**, or fewer friends in **Crew**.
 - **Change what they say.** Use **Edit the phrases** in Setup and **Edit what they say** in Crew. They are plain text files, and changes apply when you save.
 - **Your files.** Settings, phrases, photos and music all live in one folder, **Chaffy files**, next to the app. Open it from **Setup > Open my files**. If you come from an older version, your loose files move in there by themselves.
-- **Memory.** All five at Small use about 400 MB. Bigger sizes use more, and fewer friends use less.
+- **Memory.** All six at Small use about 450 MB. Bigger sizes use more, and fewer friends use less.
 
 ## Updates
 
